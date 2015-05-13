@@ -28,3 +28,24 @@ dd bs=4M if=~/hypriot-rpi-20150416-201537.img of=/dev/mmcblk0
 ``` 
 
 où if est suivi du chemin vers l'image et of est suivi nom système du mount /dev/mmcblk0 la carte SD.
+
+* Il ne reste plus qu'à attendre 5 à 10 min que la copie sur la carte s'effectue.
+
+* Insérer maintenant la carte dans le Raspberry Pi, brancher un cable ethernet relier à votre réseau, si vous ne connaissait pas par avance l'IP de votre Raspberry, branchez un clavier et un écran.
+
+* Démarrer la bête...  
+
+* Connecter vous via votre pc en ssh au raspberry:
+
+> Pour ceux qui n'ont pas L'iP du raspberry (donc connecté à son écran et clavier) faites un: ``` sudo ifconfig ``` et récupérer son IP eth0
+
+``` ssh pi@votre_ip ```
+
+mot de passe: raspberry
+
+connection en root: 
+``` sudo -s ```
+
+mot de passe: hypriot
+ 
+
