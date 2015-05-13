@@ -47,5 +47,28 @@ Les Matériels retenus pour faire fonctionner les services webSIG sont:
 
 > prix env= 45€
 
-Voici un aperçu des composants
+Un global, avec les cables, adapteurs pour env: 110€, 62€ si pas besoin de batterie.
+
+________________________________________________________________________________
+
+2. Programmes:
+
+* Ce projet est monté sur linux Debian avec Docker pour les containers logiciels. J'ai fait le choix de partir sur l'image crée par Hypriot (http://blog.hypriot.com/) qui intègre directement les deux tout en étant léger:
+
+```
+http://blog.hypriot.com/downloads/
+```
+
+* Pour la base de données, Docker Postgresql et postgis. Cette image viens du dépôt  kartoza/docker-postgis (https://github.com/kartoza/docker-postgis), et à été quelque peut modifié pour que ça tourne sous Raspberry:
+
+
+
+
+
+
+
+
+
+
+
 
