@@ -10,13 +10,28 @@ Voici une vue du fonctionnement de Docker vs virtualisation:
 
 Ici voici l'architecture d'un serveur complet sous Docker:
 
-Nous pouvons voir que notre hôte héberge quelques services, Docker et les fichiers de données rémanent.
-L'ensemble des applications est "containerisé, permettant une souplesse, une facilité et une rapidité d'installation.
+Nous pouvons voir que notre hôte héberge quelques services, Docker et les fichiers de données rémanents.
+L'ensemble des applications sont "containerisées", permettant une souplesse, une facilité et une rapidité d'installation.
 
-![docker_lizmap](https://cloud.githubusercontent.com/assets/6421175/4627293/b7a0a594-5389-11e4-909b-916039a16981.png)
+![docker_lizmap](https://cloud.githubusercontent.com/assets/6421175/7345474/3f403ca0-ecd5-11e4-8675-714fb9388863.jpg)
 
+____________________________________________________________________
 
+**Commandes essentielles de Docker**
 
+* ```docker pull jancelin/docker-lizmap``` --> construit l'image venant de dockerhub.
+* ```docker docker build -t jancelin/docker-lizmap git://github.com/jancelin/docker-lizmap ```--> construit l'image via mon dépôt github, permet de voir toute l'installation.
+* ```docker images``` --> Voir les images disponible dans son docker
+* ```docker rmi name_of_image --> supprime l'image```.
+* ```docker run --restart="always" --name "websig-lizmap" -p 8081:80 -d -t -v /your_qgis_folder:/home:ro -v /your_config_folder:/home2 jancelin/docker-lizmap ```--> démarre lizmap container
+* ```docker ps -a ```--> liste des container et status.
+* ```docker start name_container``` --> démarre container.
+* ```docker stop name_container``` --> arrête container.
+* ```docker rm name_container``` --> supprime le container (possibilité de : docker stop name_container && docker rm name_container)
+* ```docker exec -it name_container bash ```--> rentre dans le container avec une session root shell.
+* ```docker cp <containerId>:/file/path/within/container /host/path/target``` ---> copie des fichier du container vers l'hôte.
+* ```docker exec -i moncontainer /bin/bash -c 'cat > /inside-container-file' < fichier-exterieur``` ---> copie des fichiers de l'hôte vers le container
+* .... ---> https://docs.docker.com/userguide/
 
 
 
