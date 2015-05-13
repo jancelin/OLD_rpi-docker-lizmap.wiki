@@ -15,7 +15,7 @@ L'ensemble des applications sont "containerisées", permettant une souplesse, un
 
 ![docker_lizmap](https://cloud.githubusercontent.com/assets/6421175/7345474/3f403ca0-ecd5-11e4-8675-714fb9388863.jpg)
 
-> L'installation sur le raspberry ne comprendra que deux images et deux containers (rpi_docker_postgis et docker rpi_docker_lizmap.
+> L'installation sur le raspberry ne comprendra que deux images et deux containers (rpi_docker_postgis et docker rpi_docker_lizmap).
 ____________________________________________________________________
 
 **Commandes essentielles de Docker**
