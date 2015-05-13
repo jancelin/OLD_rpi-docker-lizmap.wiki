@@ -59,7 +59,7 @@ ________________________________________________________________________________
 http://blog.hypriot.com/downloads/
 ```
 
-* Pour la base de données, Docker Postgresql et postgis. Cette image viens du dépôt  kartoza/docker-postgis (https://github.com/kartoza/docker-postgis), et à été quelque peut modifié pour que ça tourne sur un Raspberry et y ai rajouté Slony (http://www.slony.fr/) pour la réplication master slave avec le serveur central:
+* Pour la base de données, Docker Postgresql et postgis. Cette image viens du dépôt  kartoza/docker-postgis (https://github.com/kartoza/docker-postgis), et à été quelque peut modifié pour que ça tourne sur un Raspberry. J' ai également rajouté Slony (http://www.slony.fr/) pour la réplication master slave avec le serveur central:
 
 ```
 https://github.com/jancelin/docker-postgis-rpi
@@ -71,7 +71,7 @@ https://github.com/jancelin/docker-postgis-rpi
 https://github.com/jancelin/rpi-docker-lizmap
 ```
 
-Vous pouvez bien sur installer la version serveur docker lizmap: https://github.com/jancelin/docker-lizmap
+Vous pouvez aussi installer la version docker lizmap sur votre pc ou serveur: https://github.com/jancelin/docker-lizmap
 
 
 ____________________________________________________________________________
