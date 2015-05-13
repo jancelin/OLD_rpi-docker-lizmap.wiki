@@ -23,4 +23,4 @@ Mais pour quoi faire?
 
 > * Que la visualisation et l'intégration des données se fasse sur une tablette, smartphone, pc; sans client lourd, et en wifi direct.
 
-
+> * Que les données soit synchronisées vers une base centrale quand le serveur dispose d'une connexion sécurisé en ethernet.
