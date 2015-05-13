@@ -177,6 +177,6 @@ et dé-commenter la ligne suivante
 
 
 
-La procédure qui suit s'arrête (pour des raison de protection du réseau) à la création d'un connexion directe wifi. Il est possible d'autoriser la connexion vers le web, donc de créer un borne wifi si vous suivez ce lien: http://www.daveconroy.com/using-your-raspberry-pi-as-a-wireless-router-and-web-server/
+La procédure qui suit s'arrête (pour des raison de protection du réseau) à la création d'un connexion directe wifi. Il est possible d'autoriser la connexion vers le web, donc de créer un borne wifi. Tuto complet en anglais sur ce site: http://www.daveconroy.com/using-your-raspberry-pi-as-a-wireless-router-and-web-server/
 
 
