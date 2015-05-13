@@ -3,6 +3,8 @@ Welcome to the rpi-docker-lizmap wiki!
 Sorry for the English. This wiki is for the moment in French.
 
 -------------------------------------------------------------------------------
+![rpi_lizmap](https://pbs.twimg.com/media/B6vkcZeIMAAS3Tp.jpg:large)
+
 
 Tout d'abord à quoi ça sert ce truc?
 
@@ -74,7 +76,6 @@ Vous pouvez aussi installer la version docker lizmap sur votre pc ou serveur: ht
 
 
 ____________________________________________________________________________
-
 
 
 
