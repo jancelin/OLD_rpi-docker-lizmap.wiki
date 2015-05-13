@@ -1,7 +1,7 @@
 Welcome to the rpi-docker-lizmap wiki!
 
 Sorry for the English. This wiki is for the moment in the language of Molière.
-The codes will happily language Linux.
+The codes will happily in Linux language.
 
 -------------------------------------------------------------------------------
 
