@@ -28,7 +28,7 @@ Mais pour quoi faire?
 
 ___________________________________________________________________________________
 
-** Matériel **
+**Matériel**
 
 Les Matériels retenus pour faire fonctionner les services webSIG sont:
 
