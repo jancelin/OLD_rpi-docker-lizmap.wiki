@@ -152,17 +152,17 @@ interface wlan0;
 sudo hostapd -B /etc/hostapd/hostapd.conf
 sudo /etc/init.d/isc-dhcp-server restart
 ```
-*lancer l'accès sans fil au démarrage avec la commande suivante
+* Lancer l'accès sans fil au démarrage avec la commande suivante
 
 ```
 sudo nano /etc/hostapd/hostapd.conf
 ```
 
-et décommenter et en mettant à jour la ligne suivante
+et dé-commenter la ligne suivante
 
 ``` DAEMON_CONF="/etc/hostapd/hostapd.conf" ```
 
-* C'est fini pour le wifi. Vous pouvez vous connecter au réseau WIFI "framboise" et bientôt accéder à vos service via cette adresse: http://10.10.0.25
+* C'est fini pour le wifi. Vous pouvez vous connecter au **réseau WIFI "framboise"** et bientôt accéder à vos service via cette adresse: **http://10.10.0.25**
 
 
 
