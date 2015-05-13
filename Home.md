@@ -27,7 +27,7 @@ Mais pour quoi faire?
 
 ___________________________________________________________________________________
 
-1. Matériel
+** Matériel**
 
 Les Matériels retenus pour faire fonctionner les services webSIG sont:
 
@@ -51,7 +51,7 @@ Un global, avec les cables, adapteurs pour env: 110€, 62€ si pas besoin de b
 
 ________________________________________________________________________________
 
-2. Programmes:
+**Programmes:**
 
 * Ce projet est monté sur linux Debian avec Docker pour les containers logiciels. J'ai fait le choix de partir sur l'image crée par Hypriot (http://blog.hypriot.com/) qui intègre directement les deux tout en étant léger:
 
