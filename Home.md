@@ -34,7 +34,7 @@ Les Matériels retenus pour faire fonctionner les services webSIG sont:
 
 * un Raspberry Pi 2.
 
-> Pourquoi? Parceque c'est pas cher, il y a une grande communauté de bidouilleur, et debian et Docker fonctionnent très bien sur les puces armhf, donc on peut installer à peut près tout les logiciels présent sur un serveur linux classique. Prix env= 35€
+> Pourquoi? Parceque il y a une grande communauté de bidouilleur, et debian et Docker fonctionnent très bien sur les puces armhf, donc on peut installer à peut près tout les logiciels présent sur un serveur linux classique. Prix env= 35€
 
 * un dongle wifi Edimax. Pour communiquer avec le raspberry en wifi
 
